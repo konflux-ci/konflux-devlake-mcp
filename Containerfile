@@ -94,6 +94,7 @@ ENV PATH=/usr/local/bin:$PATH \
 # Copy application code
 # Copy files in order of change frequency (least to most frequent)
 # This optimizes Docker layer caching
+COPY LICENSE ./LICENSE
 COPY __init__.py .
 COPY konflux-devlake-mcp.py .
 COPY server/ ./server/
